@@ -28,3 +28,16 @@ When clicked, it automatically redirects to a **loading screen** before navigati
   <img width="40%" height="60%" alt="image" src="https://github.com/user-attachments/assets/591f4e50-d355-4a9a-bfaa-b49bcf210c0a" />
 </div>
 
+---
+
+## 🧑‍💻 Author
+
+**Wissem Benkhaled**
+
+💌 **Email:** [wissembenkhaled85@gmail.com](mailto:wissembenkhaled85@gmail.com)  
+💼 **LinkedIn:** [linkedin.com/in/wissem-benkhaled](https://www.linkedin.com/in/wissem-benkhaled/)  
+🐙 **GitHub:** [github.com/Wissem-Benkhaled](https://github.com/Wissem-Benkhaled)  
+🌐 **Portfolio:** [wissembenkhaled.netlify.app](https://wissembenkhaled.netlify.app/)
+
+---
+
